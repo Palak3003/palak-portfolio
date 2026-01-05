@@ -3,7 +3,7 @@ function About() {
     <section id="about" className="container py-5">
       <h2 className="fw-bold mb-4">About Me</h2>
       <p>
-  Hello, I’m <strong>Palak Bhardwaj</strong>, a third-year B.Tech student specializing in
+  Hello, I’m <strong>Jh Bhardwaj</strong>, a third-year B.Tech student specializing in
   Computer Science and Engineering at GLA University, Mathura.
 </p>
 <p>
